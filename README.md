@@ -11,6 +11,8 @@ This is a working prototype for the hackathon problem "Agentic AI-Powered Intera
 You need Python 3.11 or newer. The dashboard is already built, so Node is not needed.
 
 ```bash
+git clone https://github.com/WannaLearnCodingForFun/MimicNet.git
+cd MimicNet
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
