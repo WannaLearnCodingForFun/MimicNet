@@ -6,6 +6,19 @@ This is a working prototype for the hackathon problem "Agentic AI-Powered Intera
 
 ![A contradiction caught in conversation](docs/img/conversation.png)
 
+## Repository Structure
+
+| Directory | Purpose |
+|-----------|---------|
+| `backend/` | Backend services and agent orchestration |
+| `web/` | Investigator dashboard |
+| `shops/` | E-commerce demonstration environments |
+| `eval/` | System evaluation |
+| `tests/` | Automated testing |
+| `docs/` | Project documentation |
+| `run.py` | Application entry point |
+| `.env.example` | Environment configuration template |
+
 ## Start it
 
 You need Python 3.11 or newer. The dashboard is already built, so Node is not needed.
