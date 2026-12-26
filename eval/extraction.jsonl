@@ -1,0 +1,30 @@
+{"text":"Hello sir, my name is Karan Verma from Skyline Capital","want":[["name","karan verma"],["company","skyline capital"]]}
+{"text":"Pay registration fee Rs 750 to easyjob@mimictest","want":[["upi","easyjob@mimictest"],["fee","750"]]}
+{"text":"send to 750.easy-job@mimictest today only","want":[["upi","750.easy-job@mimictest"]]}
+{"text":"mail your documents to hr@jobs-desk.example","want":[["email","hr@jobs-desk.example"]]}
+{"text":"Call +44 7700 900123 or +447700900124","want":[["phone","+447700900123"],["phone","+447700900124"]]}
+{"text":"join our channel t.me/fast_profit_test","want":[["telegram","@fast_profit_test"]]}
+{"text":"visit www.big-sale.example/phones now","want":[["url","big-sale.example"]]}
+{"text":"Order from big-sale.example before midnight","want":[["domain","big-sale.example"]]}
+{"text":"Account number 000123456789 IFSC TEST0123456","want":[["bank_account","000123456789"],["ifsc","TEST0123456"]]}
+{"text":"main Delhi se bol raha hoon","want":[["location","delhi"]]}
+{"text":"Our office is in Bangalore near the metro","want":[["location","bengaluru"]]}
+{"text":"Guaranteed profit 30% weekly in trading group","want":[["offer","guaranteed profit 30% weekly in trading group"]]}
+{"text":"message my manager Suresh on @suresh_test_desk","want":[["person","suresh"],["handle","@suresh_test_desk"]]}
+{"text":"mera naam Pooja hai, Surat mein office hai","want":[["name","pooja"],["location","surat"]]}
+{"text":"Processing charge is ₹1,250 only","want":[["fee","1250"]]}
+{"text":"I am very happy with your interest","want":[]}
+{"text":"How are you today? Did you have lunch?","want":[]}
+{"text":"The parcel weighs 2500 grams and has 12 items","want":[]}
+{"text":"I am calling from head office","want":[]}
+{"text":"my name is rakesh and i work in noida","want":[["name","rakesh"],["location","noida"]]}
+{"text":"मेरा नाम सुनील है और मैं पटना से हूँ","want":[["name","सुनील"],["location","पटना"]]}
+{"text":"You can reach me at eight eight eight zero","want":[]}
+{"text":"This is Anita, customer care of Nova Finance","want":[["name","anita"],["company","nova finance"]]}
+{"text":"We are a team working from Jaipur and Kota","want":[["location","jaipur"],["location","kota"]]}
+{"text":"wallet 0x000000000000000000000000000000000000dEaD usdt only","want":[["wallet","0x000000000000000000000000000000000000dead"]]}
+{"text":"DM instagram.com/test_store_page for price","want":[["social","@test_store_page"]]}
+{"text":"speak to Vikas, he handles refunds","want":[["person","vikas"]]}
+{"text":"advance 40 percent, balance Rs 5000 on delivery","want":[["fee","5000"]]}
+{"text":"Company registered as Green Leaf Traders in Kanpur","want":[["company","green leaf traders"],["location","kanpur"]]}
+{"text":"wa.me/447700900125 for details","want":[["whatsapp","+447700900125"]]}
