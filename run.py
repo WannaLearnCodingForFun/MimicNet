@@ -12,6 +12,7 @@ from shops.app import bazaar, loom  # noqa: E402
 
 
 async def main():
+    # Bind all servers to localhost to prevent unintended external access
     serve = lambda a, p: uvicorn.Server(uvicorn.Config(a, host="127.0.0.1", port=p, log_level="warning"))
     apps = [serve(app, config.PORT)] + ([] if "--no-shops" in sys.argv else [serve(bazaar, 8101), serve(loom, 8102)])
 
